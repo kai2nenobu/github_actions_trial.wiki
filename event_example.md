@@ -1,6 +1,6 @@
 # `pull_request`
 
-## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)を作成してときのgithubコンテキスト。
+## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)を作成したときのgithubコンテキスト
 
 ``` json
 {
@@ -35,7 +35,7 @@
 }
 ```
 
-## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)を作成したときのイベントオブジェクト(`"action": "opened"`)。
+## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)を作成したときのイベントオブジェクト(`"action": "opened"`)
 
 <details>
 <summary>長いので折りたたみ</summary>
@@ -506,7 +506,7 @@
 
 </details>
 
-## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)に再プッシュしたときのイベントオブジェクト(`"action": "synchronize"`)。
+## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)に再プッシュしたときのイベントオブジェクト(`"action": "synchronize"`)
 
 <details>
 <summary>長いので折りたたみ</summary>
@@ -980,7 +980,7 @@
 
 </details>
 
-## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)をマージしたときのイベントオブジェクト(`"action": "closed"`)。
+## [#6](https://github.com/kai2nenobu/github_actions_trial/pull/6)をマージしたときのイベントオブジェクト(`"action": "closed"`)
 
 <details>
 <summary>長いので折りたたみ</summary>
